@@ -1,169 +1,93 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Fadhel Arar Maghfuri — Data Analyst focused on business intelligence, supply chain analytics, reporting automation and decision support.">
-  <meta name="theme-color" content="#f7f9fc">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Fadhel Maghfuri — Data Analyst & BI">
-  <meta property="og:description" content="Turning complex operational data into clear, decision-ready insight.">
-  <title>Fadhel Maghfuri — Data Analyst & Business Intelligence</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Fadhel Maghfuri — Data Analyst focused on business intelligence, supply chain analytics, reporting automation and decision support.">
+<meta name="theme-color" content="#101713">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fadhel Maghfuri — Data Analyst">
+<meta property="og:description" content="A personal analytics workspace: projects, experience and capabilities.">
+<title>Fadhel Maghfuri — Portfolio OS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header" id="top">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Fadhel Maghfuri home"><span class="brand-mark">FM</span><span>Fadhel Maghfuri</span></a>
-      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
-      <div class="nav-links" id="nav-links">
-        <a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Selected work</a><a href="#toolkit">Toolkit</a>
-        <a class="nav-cta" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
-        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle theme"><span aria-hidden="true">◐</span></button>
-      </div>
-    </nav>
+<a class="skip-link" href="#workspace">Skip to portfolio</a>
+<div class="boot-screen" id="boot-screen" aria-label="Portfolio loading screen">
+  <div class="boot-window"><div class="boot-top"><span>FM SYSTEM BIOS</span><span>VERSION 2.6.12</span></div>
+  <div class="boot-brand"><span class="boot-mark">FM</span><div><p>FADEL MAGHFURI</p><h1>PORTFOLIO <em>OS</em></h1></div></div>
+  <p class="boot-quote">Turning operational data into decisions that move business forward.</p>
+  <div class="boot-progress"><span id="boot-progress"></span></div>
+  <div class="boot-status"><span id="boot-message">INITIALIZING WORKSPACE...</span><span>SYS/READY</span></div>
+  <button id="start-system" class="boot-start" type="button">[ ENTER WORKSPACE ] <span>↵</span></button>
+  <small>PRESS ENTER OR CLICK TO CONTINUE</small></div>
+</div>
+<div class="app-shell" id="workspace">
+  <header class="topbar">
+    <a class="brand" href="#dashboard" aria-label="Fadhel Maghfuri home"><span class="brand-icon">FM</span><span>FM<span class="brand-muted">.OS</span></span></a>
+    <div class="topbar-center"><span class="live-dot"></span><span>PERSONAL ANALYTICS WORKSPACE</span><span class="topbar-divider">/</span><span id="active-module">DASHBOARD</span></div>
+    <div class="topbar-right"><span class="system-clock" id="system-clock">--:--:--</span><button class="icon-button" id="theme-toggle" aria-label="Toggle theme" title="Toggle theme">◐</button><button class="menu-button" id="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button></div>
   </header>
-
-  <main id="main">
-    <section class="hero section-shell" id="home">
-      <div class="hero-grid container">
-        <div class="hero-copy reveal">
-          <div class="availability"><span class="availability-dot"></span> DATA ANALYST · SAUDI ARABIA</div>
-          <p class="eyebrow">Business intelligence / Analytics / Automation</p>
-          <h1>Making data<br><span>work smarter.</span></h1>
-          <p class="hero-lede">I turn complex operational data into clear reporting, useful insights, and better business decisions.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↗</span></a>
-            <a class="button button-secondary" href="assets/documents/Fadhel-Arar-Maghfuri-CV.pdf" target="_blank" rel="noopener">View résumé <span aria-hidden="true">↓</span></a>
-          </div>
-          <div class="hero-meta"><span>Management Information Systems</span><span class="meta-divider"></span><span>King Abdulaziz University</span></div>
-        </div>
-        <div class="hero-visual reveal" aria-label="Illustration of an analytics workflow">
-          <div class="visual-top"><span class="visual-label">THE ANALYTICS LOOP</span><span class="visual-status"><i></i> Insight-led</span></div>
-          <div class="visual-heading">From information<br>to <span>impact.</span></div>
-          <div class="visual-flow">
-            <div class="flow-card"><span class="flow-index">01</span><div><b>Understand</b><small>Business questions &amp; KPIs</small></div><span class="flow-symbol">⌕</span></div>
-            <div class="flow-connector"></div>
-            <div class="flow-card"><span class="flow-index">02</span><div><b>Transform</b><small>Clean, model &amp; validate data</small></div><span class="flow-symbol">⌘</span></div>
-            <div class="flow-connector"></div>
-            <div class="flow-card flow-card-active"><span class="flow-index">03</span><div><b>Activate</b><small>Dashboards &amp; decisions</small></div><span class="flow-symbol">↗</span></div>
-          </div>
-          <div class="visual-foot"><span>ACCURACY</span><span>AUTOMATION</span><span>CLARITY</span></div>
-          <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
-        </div>
+  <div class="workspace-grid">
+    <aside class="sidebar" id="sidebar">
+      <div class="profile-mini"><div class="avatar">FM</div><div><strong>Fadhel Maghfuri</strong><small>DATA ANALYST · KSA</small></div><span class="online-indicator"></span></div>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="side-nav" aria-label="Portfolio navigation">
+        <a href="#dashboard" class="side-link active" data-section="dashboard"><span class="nav-symbol">▦</span><span>Dashboard</span><kbd>01</kbd></a>
+        <a href="#about" class="side-link" data-section="about"><span class="nav-symbol">◎</span><span>About me</span><kbd>02</kbd></a>
+        <a href="#projects" class="side-link" data-section="projects"><span class="nav-symbol">▤</span><span>Projects</span><kbd>03</kbd></a>
+        <a href="#experience" class="side-link" data-section="experience"><span class="nav-symbol">◷</span><span>Experience</span><kbd>04</kbd></a>
+        <a href="#education" class="side-link" data-section="education"><span class="nav-symbol">⌂</span><span>Education</span><kbd>05</kbd></a>
+        <a href="#contact" class="side-link" data-section="contact"><span class="nav-symbol">↗</span><span>Contact</span><kbd>06</kbd></a>
+      </nav>
+      <div class="side-label side-label-files">SYSTEM FILES <span>06</span></div>
+      <div class="file-list">
+        <a href="#projects"><span class="file-icon">▧</span>Supply chain.pbix</a>
+        <a href="#projects"><span class="file-icon">▧</span>Performance.pbix</a>
+        <a href="#projects"><span class="file-icon">▧</span>Certification.kpi</a>
+        <a href="#projects"><span class="file-icon">▧</span>Attendance.hr</a>
+        <a href="#projects"><span class="file-icon">▧</span>Sales.analysis</a>
+        <a href="#projects"><span class="file-icon">▧</span>Stock.review</a>
       </div>
-      <a class="hero-scroll" href="#about"><span>Scroll to explore</span><i></i></a>
-    </section>
-
-    <section class="intro section-pad" id="about">
-      <div class="container intro-grid">
-        <div class="section-label reveal"><span class="section-number">01 / ABOUT</span><span class="label-rule"></span></div>
-        <div class="intro-content reveal">
-          <h2>Good analysis is more than a chart. It makes the next move <span>clear.</span></h2>
-          <div class="intro-bottom">
-            <p>I’m a Management Information Systems graduate and Data Analyst with experience across retail, infrastructure, and enterprise environments. I work at the intersection of business needs and data—building reporting systems, validating information, and translating performance into practical insight.</p>
-            <a class="text-link" href="#experience">Explore my experience <span>↗</span></a>
-          </div>
+      <div class="sidebar-bottom"><div class="system-card"><span class="system-card-icon">⌘</span><div><b>System status</b><small><i></i> All systems operational</small></div></div><div class="sidebar-foot"><span>FM OS v2.6</span><span>© 2026</span></div></div>
+    </aside>
+    <main class="main-content">
+      <section class="module dashboard-module" id="dashboard">
+        <div class="module-heading"><div><div class="breadcrumb">ROOT <span>/</span> DASHBOARD <span>/</span> OVERVIEW</div><p class="eyebrow"><span class="eyebrow-mark">▮</span> WELCOME TO MY WORKSPACE</p><h1>Hi, I’m <span>Fadhel.</span></h1><p class="hero-subtitle">Data Analyst focused on Business Intelligence, Supply Chain Analytics &amp; Automation.</p></div><div class="heading-actions"><span class="session-pill"><i></i> ACTIVE SESSION</span><a class="small-button" href="assets/documents/Fadhel-Arar-Maghfuri-CV.pdf" target="_blank" rel="noopener">↓ DOWNLOAD CV</a></div></div>
+        <div class="hero-terminal">
+          <div class="terminal-bar"><div class="terminal-lights"><i></i><i></i><i></i></div><span>fadel@analytics: ~/portfolio</span><span class="terminal-lock">● ENCRYPTED VIEW</span></div>
+          <div class="terminal-body"><div class="terminal-copy"><p class="terminal-line"><span>fadel@analytics</span>:<b>~</b>$ whoami</p><h2>Turning data into<br><em>clear decisions.</em></h2><p class="terminal-description">I build reporting systems, analyze operational performance, and translate complex information into practical business insight.</p><div class="hero-buttons"><a class="primary-button" href="#projects">EXPLORE PROJECTS <span>↗</span></a><a class="outline-button" href="#contact">LET’S CONNECT</a></div></div>
+            <div class="terminal-visual" aria-label="Data analytics workflow visualization"><div class="visual-caption"><span>ANALYTICS PIPELINE</span><span class="pulse-label"><i></i> LIVE</span></div><div class="pipeline"><div class="pipeline-node"><b>01</b><strong>COLLECT</strong><small>Source data</small></div><span class="pipeline-arrow">↓</span><div class="pipeline-node"><b>02</b><strong>ANALYZE</strong><small>Model &amp; validate</small></div><span class="pipeline-arrow">↓</span><div class="pipeline-node active-node"><b>03</b><strong>ACT</strong><small>Insight &amp; decisions</small></div></div><div class="visual-foot"><span>POWER BI</span><span>SQL</span><span>PYTHON</span><span>ODOO</span></div></div>
+          </div><div class="terminal-bottom"><span>SESSION ID: FM-2026-001</span><span>LOCATION: JEDDAH, SAUDI ARABIA</span><span>STATUS: READY_</span></div>
         </div>
-      </div>
-      <div class="container proof-strip reveal">
-        <div><strong>BI</strong><span>Decision-ready reporting</span></div>
-        <div><strong>ETL</strong><span>Reliable data preparation</span></div>
-        <div><strong>KPI</strong><span>Performance measurement</span></div>
-        <div><strong>AI</strong><span>Analytics workflow innovation</span></div>
-      </div>
-    </section>
-
-    <section class="experience section-pad" id="experience">
-      <div class="container">
-        <div class="section-head reveal"><div><span class="section-number">02 / EXPERIENCE</span><p class="eyebrow">Professional journey</p><h2>Where business meets data.</h2></div><p class="section-aside">A mix of hands-on analytics, operational reporting, and process improvement across different business environments.</p></div>
-        <div class="experience-list">
-          <article class="experience-item reveal">
-            <div class="experience-period"><span class="current-dot"></span> CURRENT ROLE</div>
-            <div class="experience-main"><div class="experience-title"><div><h3>Data Analyst</h3><p>IBRAQ Perfumes</p></div><span class="experience-location">Saudi Arabia</span></div><p>Developing business intelligence and supply chain analytics for a multi-market retail operation. Focused on sales and inventory visibility, replenishment analysis, KPI monitoring, and automated reporting workflows.</p><div class="tag-list"><span>Power BI</span><span>SQL</span><span>Odoo</span><span>Excel</span><span>Python</span><span>Supply Chain Analytics</span></div></div>
-          </article>
-          <article class="experience-item reveal">
-            <div class="experience-period">2026</div>
-            <div class="experience-main"><div class="experience-title"><div><h3>Reports Management Officer</h3><p>ICAD-KSA · Jeddah Airport Company project</p></div><span class="experience-location">Jeddah, KSA</span></div><p>Built and maintained Power BI dashboards and Excel trackers, validated system data, investigated discrepancies, and supported operational KPI reporting.</p><div class="tag-list"><span>Power BI</span><span>Excel</span><span>Data Validation</span><span>KPI Reporting</span></div></div>
-          </article>
-          <article class="experience-item reveal">
-            <div class="experience-period">2026</div>
-            <div class="experience-main"><div class="experience-title"><div><h3>Data Analyst Trainee</h3><p>Panda Retail Company · Savola Group</p></div><span class="experience-location">Jeddah, KSA</span></div><p>Developed a centralized Human Capital project tracker and Power BI reporting hub, and automated parts of the HR job evaluation workflow using Power Automate, SharePoint, and Excel.</p><div class="tag-list"><span>Power BI</span><span>Power Automate</span><span>SharePoint</span><span>HR Analytics</span></div></div>
-          </article>
-          <article class="experience-item reveal">
-            <div class="experience-period">2025–2026</div>
-            <div class="experience-main"><div class="experience-title"><div><h3>Data Analyst Trainee</h3><p>Saudi Aramco</p></div><span class="experience-location">Dhahran, KSA</span></div><p>Created certification KPI dashboards and automated tracking workflows, helping reduce manual workload and improve reporting consistency.</p><div class="tag-list"><span>Power BI</span><span>Advanced Excel</span><span>Power Automate</span></div></div>
-          </article>
-          
-        </div>
-      </div>
-    </section>
-
-    <section class="work section-pad" id="work">
-      <div class="container">
-        <div class="section-head work-head reveal"><div><span class="section-number">03 / SELECTED WORK</span><p class="eyebrow">Projects &amp; case studies</p><h2>Turning analysis into action.</h2></div><p class="section-aside">A selection of dashboards and analytics initiatives. Each project starts with a business question—not a chart.</p></div>
+        <div class="stats-grid"><article class="stat-card"><div class="stat-top"><span>CORE DISCIPLINE</span><span>◈</span></div><strong>BI <small>&amp; Analytics</small></strong><p>Decision-ready reporting</p></article><article class="stat-card"><div class="stat-top"><span>DATA WORKFLOW</span><span>⌘</span></div><strong>ETL <small>/ Modeling</small></strong><p>Reliable data preparation</p></article><article class="stat-card"><div class="stat-top"><span>MEASUREMENT</span><span>⌁</span></div><strong>KPI <small>Design</small></strong><p>Performance monitoring</p></article><article class="stat-card"><div class="stat-top"><span>INNOVATION</span><span>✳</span></div><strong>Automation</strong><p>Smarter reporting workflows</p></article></div>
+        <div class="dashboard-lower"><article class="panel quick-about"><div class="panel-heading"><div><span class="panel-kicker">01 / PROFILE</span><h3>System overview</h3></div><a href="#about">OPEN FILE ↗</a></div><p>MIS graduate and Data Analyst with experience across retail, infrastructure, and enterprise environments. Bridging business requirements and technology through data.</p><div class="quick-tags"><span>Business Intelligence</span><span>Retail Analytics</span><span>Supply Chain</span></div></article><article class="panel featured-panel"><div class="panel-heading"><div><span class="panel-kicker">02 / PINNED PROJECT</span><h3>Featured work</h3></div><span class="file-badge">.PBIX</span></div><div class="featured-content"><div class="featured-icon">▥</div><div><strong>Supply Chain Intelligence</strong><p>Sales · Inventory · Replenishment</p><a href="#projects">VIEW PROJECT ↗</a></div></div></article></div>
+      </section>
+      <section class="module" id="about"><div class="section-title"><div class="breadcrumb">ROOT <span>/</span> PROFILE <span>/</span> ABOUT</div><p class="eyebrow">PERSONAL PROFILE</p><h2>About <em>me.</em></h2><p class="section-intro">A business-minded analyst with a systems perspective.</p></div><div class="about-layout"><article class="panel about-main"><span class="panel-kicker">PROFILE.TXT</span><h3>Good analysis makes the next move clear.</h3><p>I’m a Management Information Systems graduate and Data Analyst with experience across retail, infrastructure, and enterprise environments. I work at the intersection of business needs and data—building reporting systems, validating information, and translating performance into practical insight.</p><p>My work spans business intelligence, sales and inventory analysis, operational KPI monitoring, and workflow automation. I care about making information reliable, understandable, and useful to the people making decisions.</p></article><article class="panel capability-panel"><span class="panel-kicker">CAPABILITY INDEX</span><div class="capability-row"><span>01</span><div><b>Business Intelligence</b><small>Dashboards, DAX, KPI design</small></div><i>↗</i></div><div class="capability-row"><span>02</span><div><b>Data Analysis</b><small>SQL, Excel, Power Query, Python</small></div><i>↗</i></div><div class="capability-row"><span>03</span><div><b>Automation</b><small>Power Automate, SharePoint, Odoo</small></div><i>↗</i></div><div class="capability-row"><span>04</span><div><b>Business Domains</b><small>Retail, supply chain, HR analytics</small></div><i>↗</i></div></article></div></section>
+      <section class="module" id="projects"><div class="section-title"><div class="breadcrumb">ROOT <span>/</span> FILE SYSTEM <span>/</span> PROJECTS</div><p class="eyebrow">SELECTED WORK · 06 FILES</p><h2>Featured <em>projects.</em></h2><p class="section-intro">A selection of dashboards and analytics initiatives, organized as project files.</p></div><div class="project-toolbar"><span>DIRECTORY: /PORTFOLIO/PROJECTS</span><span>6 ITEMS <b>·</b> SORTED BY FEATURED</span></div>
         <div class="project-grid">
-          <article class="project-card project-featured reveal">
-            <div class="project-art supply-art"><div class="art-top"><span>SUPPLY CHAIN / BI</span><span>01</span></div><div class="supply-layout"><div class="supply-kpis"><i></i><i></i><i></i></div><div class="supply-chart"><div class="chart-bars"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div><div class="chart-line"></div></div><div class="supply-footer"><span>SALES</span><span>INVENTORY</span><span>REPLENISHMENT</span></div></div><span class="art-caption">RETAIL INTELLIGENCE</span></div>
-            <div class="project-copy"><div class="project-meta"><span>FEATURED CASE STUDY</span><span>01 — 2026</span></div><h3>Supply Chain Intelligence</h3><p>Building a connected view of sales, stock, and replenishment to help teams identify risks, prioritize actions, and make better inventory decisions.</p><div class="tag-list"><span>Power BI</span><span>Odoo</span><span>SQL</span><span>Python</span><span>Excel</span></div><button class="case-link" type="button" data-case="supply">Explore approach <span>↗</span></button></div>
-          </article>
-          <article class="project-card reveal">
-            <div class="project-image"><img src="assets/dashboards/monthly-performance.png" alt="Monthly employee performance dashboard preview" loading="lazy"><span class="image-index">02 / PEOPLE ANALYTICS</span><span class="privacy-note">Sensitive details obscured</span></div>
-            <div class="project-copy"><div class="project-meta"><span>POWER BI DASHBOARD</span><span>02</span></div><h3>Employee Performance</h3><p>A monthly and weekly view of employee performance metrics to support structured follow-up and performance conversations.</p><div class="tag-list"><span>Power BI</span><span>KPI Design</span><span>Performance Analytics</span></div><button class="case-link" type="button" data-case="performance">Explore approach <span>↗</span></button></div>
-          </article>
-          <article class="project-card reveal">
-            <div class="project-image"><img src="assets/dashboards/aramco-dashboard.png" alt="Saudi Aramco certification KPI dashboard preview" loading="lazy"><span class="image-index">03 / ENTERPRISE REPORTING</span></div>
-            <div class="project-copy"><div class="project-meta"><span>POWER BI &amp; AUTOMATION</span><span>03</span></div><h3>Certification KPI Reporting</h3><p>A certification performance overview supported by automated tracking workflows and more consistent reporting processes.</p><div class="tag-list"><span>Power BI</span><span>Excel</span><span>Power Automate</span></div><button class="case-link" type="button" data-case="certification">Explore approach <span>↗</span></button></div>
-          </article>
-          <article class="project-card reveal">
-            <div class="project-image"><img src="assets/dashboards/absence-lateness.png" alt="Absence and lateness HR analytics dashboard preview" loading="lazy"><span class="image-index">04 / HR ANALYTICS</span></div>
-            <div class="project-copy"><div class="project-meta"><span>PEOPLE ANALYTICS</span><span>04</span></div><h3>Attendance &amp; Workforce Insights</h3><p>Transforming attendance records into clear views of absence, lateness, and early-leave patterns.</p><div class="tag-list"><span>Power Query</span><span>Power BI</span><span>Data Quality</span></div><button class="case-link" type="button" data-case="attendance">Explore approach <span>↗</span></button></div>
-          </article>
-          <article class="project-card reveal">
-            <div class="project-image"><img src="assets/dashboards/sales-performance.png" alt="Sales performance analysis report preview" loading="lazy"><span class="image-index">05 / COMMERCIAL ANALYTICS</span></div>
-            <div class="project-copy"><div class="project-meta"><span>SALES ANALYSIS</span><span>05</span></div><h3>Sales Performance Analysis</h3><p>A structured view of sales KPIs and comparative trends to make performance easier to monitor and interpret.</p><div class="tag-list"><span>Data Visualization</span><span>Excel</span><span>KPI Reporting</span></div><button class="case-link" type="button" data-case="sales">Explore approach <span>↗</span></button></div>
-          </article>
-          <article class="project-card reveal">
-            <div class="project-image"><img src="assets/dashboards/stock-analysis.png" alt="Stock analysis dashboard preview" loading="lazy"><span class="image-index">06 / INVENTORY ANALYTICS</span></div>
-            <div class="project-copy"><div class="project-meta"><span>INVENTORY ANALYSIS</span><span>06</span></div><h3>Stock Analysis</h3><p>Inventory-focused reporting that connects stock positions with demand signals and product movement.</p><div class="tag-list"><span>Power BI</span><span>Inventory KPIs</span><span>Data Analysis</span></div><button class="case-link" type="button" data-case="stock">Explore approach <span>↗</span></button></div>
-          </article>
-        </div>
-        <p class="project-disclaimer">Project previews are illustrative portfolio samples. Confidential business data and personal identifiers are not displayed.</p>
-      </div>
-    </section>
-
-    <section class="toolkit section-pad" id="toolkit">
-      <div class="container toolkit-grid">
-        <div class="section-head reveal"><div><span class="section-number">04 / TOOLKIT</span><p class="eyebrow">Tools &amp; capabilities</p><h2>Built to solve the right problem.</h2></div><p class="section-aside">A practical toolkit spanning data preparation, analysis, visualization, and workflow automation.</p></div>
-        <div class="toolkit-list reveal">
-          <div class="toolkit-row"><span class="toolkit-count">01</span><div><h3>Business Intelligence</h3><p>Power BI · DAX · KPI Design · Dashboard Development · Data Storytelling</p></div><span class="toolkit-arrow">↗</span></div>
-          <div class="toolkit-row"><span class="toolkit-count">02</span><div><h3>Data &amp; Analysis</h3><p>SQL · Excel · Power Query · Python · Data Cleaning · Validation · Trend Analysis</p></div><span class="toolkit-arrow">↗</span></div>
-          <div class="toolkit-row"><span class="toolkit-count">03</span><div><h3>Automation &amp; Systems</h3><p>Power Automate · SharePoint · ERP / Odoo · Reporting Automation · Process Improvement</p></div><span class="toolkit-arrow">↗</span></div>
-          <div class="toolkit-row"><span class="toolkit-count">04</span><div><h3>Business Domains</h3><p>Retail Analytics · Supply Chain · Inventory · Sales Performance · HR Analytics</p></div><span class="toolkit-arrow">↗</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="education section-pad">
-      <div class="container education-inner reveal"><div><span class="section-number">05 / EDUCATION</span><p class="eyebrow">Academic foundation</p><h2>Business knowledge.<br><span>Technology mindset.</span></h2></div><div class="education-card"><span class="education-mark">KAU</span><div><p>Bachelor of Science</p><h3>Management Information Systems</h3><span>King Abdulaziz University</span><small>2021 — 2026</small></div></div></div>
-    </section>
-
-    <section class="contact section-pad" id="contact">
-      <div class="container contact-grid">
-        <div class="contact-copy reveal"><span class="section-number">06 / CONTACT</span><p class="eyebrow">Have a challenge in mind?</p><h2>Let’s make the data <span>useful.</span></h2><p>I’m open to conversations about analytics, business intelligence, and opportunities where data can create measurable value.</p><div class="contact-links"><a href="mailto:fadelmaghfoori@gmail.com"><span class="contact-icon">@</span><span><small>EMAIL</small>fadelmaghfoori@gmail.com</span><b>↗</b></a><a href="https://www.linkedin.com/in/fadhelmaghfuri" target="_blank" rel="noopener"><span class="contact-icon">in</span><span><small>LINKEDIN</small>Connect professionally</span><b>↗</b></a><a href="https://github.com/FadhelMaghfuri" target="_blank" rel="noopener"><span class="contact-icon">GH</span><span><small>GITHUB</small>Explore my repositories</span><b>↗</b></a></div></div>
-        <form class="contact-form reveal" id="contact-form"><div class="form-heading"><span>START A CONVERSATION</span><p>Tell me what you’re working on.</p></div><label for="name">Your name</label><input id="name" name="name" autocomplete="name" placeholder="Name" required><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required><label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="A little about the opportunity..." required></textarea><button class="button button-primary" type="submit">Prepare email <span>↗</span></button><p class="form-note">Your email app will open with the message prepared.</p></form>
-      </div>
-    </section>
-  </main>
-
-  <footer><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">FM</span><span>Fadhel Maghfuri</span></a><span>Data Analyst · Saudi Arabia</span><a href="#top">Back to top ↑</a><span class="copyright">© <span id="year"></span> Fadhel Maghfuri</span></div></footer>
-
-  <dialog class="case-dialog" id="case-dialog" aria-labelledby="case-title"><button class="dialog-close" type="button" aria-label="Close dialog">×</button><p class="eyebrow">PROJECT APPROACH</p><h2 id="case-title"></h2><p id="case-description"></p><div class="case-steps" id="case-steps"></div><p class="dialog-note">Specific client data, screenshots, and performance figures are intentionally excluded where confidentiality applies.</p></dialog>
-  <div class="toast" role="status" aria-live="polite"></div>
-  <script src="script.js"></script>
-</body>
-</html>
+          <article class="project-card project-wide"><div class="project-preview supply-preview"><div class="preview-window"><div class="preview-head"><span>SUPPLY CHAIN INTELLIGENCE</span><span>● ● ●</span></div><div class="preview-metrics"><i></i><i></i><i></i></div><div class="preview-chart"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div><div class="preview-bottom"><span>SALES</span><span>INVENTORY</span><span>REPLENISHMENT</span></div></div></div><div class="project-info"><div class="project-meta"><span>01 / RETAIL ANALYTICS</span><span class="file-badge">FEATURED</span></div><h3>Supply Chain Intelligence</h3><p>Connecting sales, stock, and replenishment signals to help teams identify risks, prioritize actions, and make better inventory decisions.</p><div class="tag-list"><span>Power BI</span><span>Odoo</span><span>SQL</span><span>Python</span><span>Excel</span></div><button class="open-project" data-project="supply">OPEN PROJECT <b>↗</b></button></div></article>
+          <article class="project-card"><div class="project-image"><img src="assets/dashboards/monthly-performance.png" alt="Monthly employee performance dashboard preview" loading="lazy"><span class="image-label">02 / PEOPLE ANALYTICS</span></div><div class="project-info"><div class="project-meta"><span>POWER BI DASHBOARD</span><span class="file-badge">.PBIX</span></div><h3>Employee Performance</h3><p>Monthly and weekly performance metrics to support structured follow-up and performance conversations.</p><div class="tag-list"><span>Power BI</span><span>KPI Design</span><span>Performance</span></div><button class="open-project" data-project="performance">OPEN PROJECT <b>↗</b></button></div></article>
+          <article class="project-card"><div class="project-image"><img src="assets/dashboards/aramco-dashboard.png" alt="Certification KPI dashboard preview" loading="lazy"><span class="image-label">03 / ENTERPRISE REPORTING</span></div><div class="project-info"><div class="project-meta"><span>POWER BI &amp; AUTOMATION</span><span class="file-badge">.KPI</span></div><h3>Certification KPI Reporting</h3><p>A certification performance overview supported by automated tracking workflows and consistent reporting processes.</p><div class="tag-list"><span>Power BI</span><span>Excel</span><span>Power Automate</span></div><button class="open-project" data-project="certification">OPEN PROJECT <b>↗</b></button></div></article>
+          <article class="project-card"><div class="project-image"><img src="assets/dashboards/absence-lateness.png" alt="Attendance and lateness dashboard preview" loading="lazy"><span class="image-label">04 / HR ANALYTICS</span></div><div class="project-info"><div class="project-meta"><span>WORKFORCE INSIGHTS</span><span class="file-badge">.HR</span></div><h3>Attendance &amp; Workforce Insights</h3><p>Turning attendance records into clear views of absence, lateness, and early-leave patterns.</p><div class="tag-list"><span>Power Query</span><span>Power BI</span><span>Data Quality</span></div><button class="open-project" data-project="attendance">OPEN PROJECT <b>↗</b></button></div></article>
+          <article class="project-card"><div class="project-image"><img src="assets/dashboards/sales-performance.png" alt="Sales performance analysis preview" loading="lazy"><span class="image-label">05 / COMMERCIAL ANALYTICS</span></div><div class="project-info"><div class="project-meta"><span>SALES ANALYSIS</span><span class="file-badge">.XLSX</span></div><h3>Sales Performance Analysis</h3><p>A structured view of sales KPIs and comparative trends to make performance easier to monitor and interpret.</p><div class="tag-list"><span>Data Visualization</span><span>Excel</span><span>KPI Reporting</span></div><button class="open-project" data-project="sales">OPEN PROJECT <b>↗</b></button></div></article>
+          <article class="project-card"><div class="project-image"><img src="assets/dashboards/stock-analysis.png" alt="Stock analysis dashboard preview" loading="lazy"><span class="image-label">06 / INVENTORY ANALYTICS</span></div><div class="project-info"><div class="project-meta"><span>INVENTORY ANALYSIS</span><span class="file-badge">.PBIX</span></div><h3>Stock Analysis</h3><p>Inventory reporting that connects stock positions with demand signals and product movement.</p><div class="tag-list"><span>Power BI</span><span>Inventory KPIs</span><span>Data Analysis</span></div><button class="open-project" data-project="stock">OPEN PROJECT <b>↗</b></button></div></article>
+        </div><p class="privacy-note">Portfolio previews are illustrative samples. Confidential business data and personal identifiers are not displayed.</p></section>
+      <section class="module" id="experience"><div class="section-title"><div class="breadcrumb">ROOT <span>/</span> SYSTEM LOGS <span>/</span> EXPERIENCE</div><p class="eyebrow">PROFESSIONAL HISTORY</p><h2>Experience <em>log.</em></h2><p class="section-intro">A timeline of analytics, reporting, and operational experience.</p></div><div class="timeline">
+        <article class="timeline-item"><div class="timeline-date"><i></i> CURRENT ROLE</div><div class="timeline-content"><div class="timeline-head"><div><h3>Data Analyst</h3><p>IBRAQ Perfumes</p></div><span class="location-tag">SAUDI ARABIA</span></div><p>Developing business intelligence and supply chain analytics for a multi-market retail operation. Focused on sales and inventory visibility, replenishment analysis, KPI monitoring, and automated reporting workflows.</p><div class="tag-list"><span>Power BI</span><span>SQL</span><span>Odoo</span><span>Excel</span><span>Python</span><span>Supply Chain</span></div></div></article>
+        <article class="timeline-item"><div class="timeline-date">2026</div><div class="timeline-content"><div class="timeline-head"><div><h3>Reports Management Officer</h3><p>ICAD-KSA · Jeddah Airport Company project</p></div><span class="location-tag">JEDDAH, KSA</span></div><p>Built and maintained Power BI dashboards and Excel trackers, validated system data, investigated discrepancies, and supported operational KPI reporting.</p><div class="tag-list"><span>Power BI</span><span>Excel</span><span>Data Validation</span><span>KPI Reporting</span></div></div></article>
+        <article class="timeline-item"><div class="timeline-date">2026</div><div class="timeline-content"><div class="timeline-head"><div><h3>Data Analyst Trainee</h3><p>Panda Retail Company · Savola Group</p></div><span class="location-tag">JEDDAH, KSA</span></div><p>Developed a centralized Human Capital project tracker and Power BI reporting hub, and automated parts of the HR job evaluation workflow using Power Automate, SharePoint, and Excel.</p><div class="tag-list"><span>Power BI</span><span>Power Automate</span><span>SharePoint</span><span>HR Analytics</span></div></div></article>
+        <article class="timeline-item"><div class="timeline-date">2025–2026</div><div class="timeline-content"><div class="timeline-head"><div><h3>Data Analyst Trainee</h3><p>Saudi Aramco</p></div><span class="location-tag">DHAHRAN, KSA</span></div><p>Created certification KPI dashboards and automated tracking workflows, helping reduce manual workload and improve reporting consistency.</p><div class="tag-list"><span>Power BI</span><span>Advanced Excel</span><span>Power Automate</span></div></div></article>
+      </div></section>
+      <section class="module" id="education"><div class="section-title"><div class="breadcrumb">ROOT <span>/</span> ACADEMIC RECORD <span>/</span> EDUCATION</div><p class="eyebrow">EDUCATION</p><h2>Academic <em>foundation.</em></h2></div><article class="education-card"><div class="education-seal">KAU</div><div class="education-details"><span class="panel-kicker">BACHELOR OF SCIENCE</span><h3>Management Information Systems</h3><p>King Abdulaziz University</p><div class="education-meta"><span>2021 — 2026</span><span>JEDDAH, SAUDI ARABIA</span></div></div><span class="education-symbol">⌂</span></article></section>
+      <section class="module" id="contact"><div class="section-title"><div class="breadcrumb">ROOT <span>/</span> COMMUNICATIONS <span>/</span> CONTACT</div><p class="eyebrow">OPEN CHANNEL</p><h2>Let’s connect<span class="cursor">_</span></h2><p class="section-intro">Have an analytics challenge or an opportunity in mind? Send a message.</p></div><div class="contact-layout"><article class="panel contact-panel"><span class="panel-kicker">DIRECT CHANNELS</span><a class="contact-row" href="mailto:fadelmaghfoori@gmail.com"><span>@</span><div><small>EMAIL</small><b>fadelmaghfoori@gmail.com</b></div><i>↗</i></a><a class="contact-row" href="https://www.linkedin.com/in/fadhelmaghfuri" target="_blank" rel="noopener"><span>in</span><div><small>LINKEDIN</small><b>Connect professionally</b></div><i>↗</i></a><a class="contact-row" href="https://github.com/FadhelMaghfuri" target="_blank" rel="noopener"><span>GH</span><div><small>GITHUB</small><b>Explore my repositories</b></div><i>↗</i></a><div class="contact-status"><i></i> AVAILABLE FOR PROFESSIONAL CONVERSATIONS</div></article><form class="panel contact-form" id="contact-form"><span class="panel-kicker">NEW MESSAGE.EXE</span><label for="name">NAME</label><input id="name" name="name" autocomplete="name" placeholder="Your name" required><label for="email">EMAIL ADDRESS</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required><label for="message">MESSAGE</label><textarea id="message" name="message" rows="4" placeholder="Tell me a little about it..." required></textarea><button class="primary-button" type="submit">COMPOSE EMAIL <span>↗</span></button><small>Your email application will open with the message prepared.</small></form></div></section>
+      <footer class="app-footer"><span>FM.OS <b>PORTFOLIO SYSTEM</b></span><span>DESIGNED &amp; BUILT WITH PURPOSE · JEDDAH, KSA</span><span>© <span id="year"></span> FADHEL MAGHFURI</span></footer>
+    </main>
+  </div>
+</div>
+<dialog class="project-dialog" id="project-dialog"><button class="dialog-close" id="dialog-close" aria-label="Close project details">×</button><div class="dialog-filetype">PROJECT FILE <span>READ ONLY</span></div><p class="eyebrow">PROJECT DETAILS</p><h2 id="dialog-title"></h2><p id="dialog-description"></p><div id="dialog-steps" class="dialog-steps"></div><small class="dialog-disclaimer">Specific client data, screenshots, and performance figures are intentionally excluded where confidentiality applies.</small></dialog>
+<script src="script.js"></script>
+</body></html>
